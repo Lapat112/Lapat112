@@ -3,14 +3,6 @@
 
 I'm a Full-Stack Developer focused on building scalable web applications, backend systems, and RESTful APIs. I've developed projects involving ERP and recruitment platforms, with a strong interest in Microservices Architecture, API Gateway, and System Design.
 
-## Currently Learning
-
-<img src="https://skillicons.dev/icons?i=redis" width="18"/> Redis ·
-<img src="https://skillicons.dev/icons?i=dotnet" width="18"/> ASP.NET Core ·
-<img src="https://skillicons.dev/icons?i=cs" width="18"/> C# ·
-<img src="https://skillicons.dev/icons?i=gitlab" width="18"/> GitLab ·
-<img src="https://skillicons.dev/icons?i=jenkins" width="18"/> Jenkins
-
 ## Languages
 
 <img src="https://skillicons.dev/icons?i=python" width="18"/> Python ·
@@ -41,8 +33,6 @@ RESTful APIs
 <img src="https://skillicons.dev/icons?i=docker" width="18"/> Docker ·
 <img src="https://skillicons.dev/icons?i=git" width="18"/> Git ·
 <img src="https://skillicons.dev/icons?i=github" width="18"/> GitHub ·
-<img src="https://skillicons.dev/icons?i=gitlab" width="18"/> GitLab ·
-<img src="https://skillicons.dev/icons?i=jenkins" width="18"/> Jenkins ·
 <img src="https://skillicons.dev/icons?i=postman" width="18"/> Postman ·
 <img src="https://skillicons.dev/icons?i=nginx" width="18"/> Nginx
 
@@ -51,3 +41,7 @@ RESTful APIs
 <img src="https://img.shields.io/badge/ChatGPT-412991?style=flat&logo=openai&logoColor=white" height="22"/> ChatGPT ·
 <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="18"/> Google Gemini ·
 <img src="https://cdn.simpleicons.org/claude/D97757" width="18"/> Claude
+
+---
+
+<sub>Currently Exploring: Redis · ASP.NET Core · C# · GitLab CI/CD · Jenkins</sub>
