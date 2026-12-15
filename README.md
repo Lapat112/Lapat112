@@ -44,4 +44,12 @@ RESTful APIs
 
 ---
 
-<sub>Currently Exploring: Redis · ASP.NET Core · C# · GitLab CI/CD · Jenkins</sub>
+## Currently Exploring
+
+I'm currently learning and exploring:
+
+- Redis
+- ASP.NET Core
+- C#
+- GitLab CI/CD
+- Jenkins
