@@ -1,4 +1,3 @@
-
 # Hi, I'm Lapat 👋
 
 I'm a Full-Stack Developer focused on building scalable web applications, backend systems, and RESTful APIs. I've developed projects involving ERP and recruitment platforms, with a strong interest in Microservices Architecture, API Gateway, and System Design.
@@ -7,8 +6,7 @@ I'm a Full-Stack Developer focused on building scalable web applications, backen
 
 <img src="https://skillicons.dev/icons?i=python" width="18"/> Python ·
 <img src="https://skillicons.dev/icons?i=js" width="18"/> JavaScript ·
-<img src="https://skillicons.dev/icons?i=ts" width="18"/> TypeScript ·
-
+<img src="https://skillicons.dev/icons?i=ts" width="18"/> TypeScript
 
 ## Back end
 
@@ -22,6 +20,7 @@ RESTful APIs
 <img src="https://skillicons.dev/icons?i=react" width="18"/> React ·
 <img src="https://skillicons.dev/icons?i=html" width="18"/> HTML ·
 <img src="https://skillicons.dev/icons?i=css" width="18"/> CSS ·
+<img src="https://skillicons.dev/icons?i=tailwind" width="18"/> Tailwind CSS ·
 JavaScript
 
 ## Databases
