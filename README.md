@@ -4,19 +4,25 @@
 I'm a Full-Stack Developer passionate about building web applications and backend systems, with a focus on ERP platforms, recruitment systems, API Gateway, and Microservices Architecture.
 
 ## Languages
-Python · JavaScript · TypeScript · SQL
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,sql" />
 
 ## Back end
-FastAPI · Node.js · Express.js · RESTful APIs
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
 
 ## Front end
-React · HTML · CSS · JavaScript
+
+<img src="https://skillicons.dev/icons?i=react,html,css" />
 
 ## Databases
-MySQL · PostgreSQL
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres" />
 
 ## Architecture
+
 Microservices · API Gateway · Load Balancing
 
 ## Tools
-Docker · Redis · Git · GitHub · GitLab · Postman · Nginx
+
+<img src="https://skillicons.dev/icons?i=docker,redis,git,github,gitlab,postman,nginx" />
