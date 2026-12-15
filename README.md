@@ -44,7 +44,7 @@ RESTful APIs
 
 ---
 
-## Currently Exploring
+## NOW Currently Exploring
 
 I'm currently learning and exploring:
 
