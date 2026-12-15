@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**Lapat112/Lapat112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Lapat 👋
 
-Here are some ideas to get you started:
+I'm a Full-Stack Developer passionate about building web applications and backend systems, with a focus on ERP platforms, recruitment systems, API Gateway, and Microservices Architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+Python · JavaScript · TypeScript · SQL
+
+## Back end
+FastAPI · Node.js · Express.js · RESTful APIs
+
+## Front end
+React · HTML · CSS · JavaScript
+
+## Databases
+MySQL · PostgreSQL
+
+## Architecture
+Microservices · API Gateway · Load Balancing
+
+## Tools
+Docker · Redis · Git · GitHub · GitLab · Postman · Nginx
