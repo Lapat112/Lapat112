@@ -32,9 +32,7 @@ JavaScript
 ## Tools
 
 <img src="https://skillicons.dev/icons?i=docker" width="18"/> Docker ·
-<img src="https://skillicons.dev/icons?i=redis" width="18"/> Redis ·
 <img src="https://skillicons.dev/icons?i=git" width="18"/> Git ·
 <img src="https://skillicons.dev/icons?i=github" width="18"/> GitHub ·
-<img src="https://skillicons.dev/icons?i=gitlab" width="18"/> GitLab ·
 <img src="https://skillicons.dev/icons?i=postman" width="18"/> Postman ·
 <img src="https://skillicons.dev/icons?i=nginx" width="18"/> Nginx
