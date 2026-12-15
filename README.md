@@ -1,6 +1,14 @@
+
 # Hi, I'm Lapat 👋
 
 I'm a Full-Stack Developer focused on building scalable web applications, backend systems, and RESTful APIs. I've developed projects involving ERP and recruitment platforms, with a strong interest in Microservices Architecture, API Gateway, and System Design.
+
+## Currently Learning
+
+- Redis
+- ASP.NET Core
+- C#
+- CI/CD Pipelines
 
 ## Languages
 
@@ -20,7 +28,7 @@ RESTful APIs
 <img src="https://skillicons.dev/icons?i=react" width="18"/> React ·
 <img src="https://skillicons.dev/icons?i=html" width="18"/> HTML ·
 <img src="https://skillicons.dev/icons?i=css" width="18"/> CSS ·
-<img src="https://skillicons.dev/icons?i=tailwind" width="18"/> Tailwind .
+<img src="https://skillicons.dev/icons?i=tailwind" width="18"/> Tailwind CSS
 
 ## Databases
 
@@ -34,3 +42,9 @@ RESTful APIs
 <img src="https://skillicons.dev/icons?i=github" width="18"/> GitHub ·
 <img src="https://skillicons.dev/icons?i=postman" width="18"/> Postman ·
 <img src="https://skillicons.dev/icons?i=nginx" width="18"/> Nginx
+
+## AI Tools
+
+<img src="https://cdn.simpleicons.org/openai" width="18"/> ChatGPT ·
+<img src="https://cdn.simpleicons.org/googlegemini" width="18"/> Google Gemini ·
+<img src="https://cdn.simpleicons.org/claude" width="18"/> Claude
