@@ -1,7 +1,7 @@
 
 # Hi, I'm Lapat 👋
 
-I'm a Full-Stack Developer Focused on building scalable web applications, backend systems, and RESTful APIs. Experienced in developing ERP and recruitment platforms, with an interest in Microservices Architecture, API Gateway, and system design.
+I'm a Full-Stack Developer focused on building scalable web applications, backend systems, and RESTful APIs. I've developed projects involving ERP and recruitment platforms, with a strong interest in Microservices Architecture, API Gateway, and System Design.
 
 ## Languages
 
