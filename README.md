@@ -8,7 +8,7 @@ I'm a Full-Stack Developer focused on building scalable web applications, backen
 <img src="https://skillicons.dev/icons?i=python" width="18"/> Python ·
 <img src="https://skillicons.dev/icons?i=js" width="18"/> JavaScript ·
 <img src="https://skillicons.dev/icons?i=ts" width="18"/> TypeScript ·
-<img src="https://skillicons.dev/icons?i=mysql" width="18"/> SQL
+
 
 ## Back end
 
