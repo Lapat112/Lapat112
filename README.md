@@ -19,6 +19,7 @@ RESTful APIs
 ## Front end
 
 <img src="https://skillicons.dev/icons?i=react" width="18"/> React ·
+<img src="https://skillicons.dev/icons?i=nextjs" width="18"/> Next.js ·
 <img src="https://skillicons.dev/icons?i=html" width="18"/> HTML ·
 <img src="https://skillicons.dev/icons?i=css" width="18"/> CSS ·
 <img src="https://skillicons.dev/icons?i=tailwind" width="18"/> Tailwind CSS
